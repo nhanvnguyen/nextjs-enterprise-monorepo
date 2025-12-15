@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.next/
+.env*
+.DS_Store
+*.log
+
+# Monorepo/Tooling
+pnpm-lock.yaml
+pnpm-debug.log
+turbo/
+coverage/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+.history/
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.Trash-*/
+.Spotlight-V100
+.fseventsd

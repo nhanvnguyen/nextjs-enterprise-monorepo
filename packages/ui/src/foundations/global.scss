@@ -1,0 +1,15 @@
+@import './variables.scss';
+@import './typography.scss';
+@import './mixins.scss';
+@import './breakpoints.scss';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: $secondary-color;
+  color: #222;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@my-new-platform/mocks",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc --declaration --emitDeclarationOnly false --outDir dist src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
